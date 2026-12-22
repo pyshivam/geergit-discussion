@@ -1,7 +1,8 @@
 # Geergit Changelog
 
-## 3.2.0-923a492 (v4.8) — 2026-12-22
+## 5.0.0-cfa0a59 — 2026-12-22
 
+- Bumps release version to 5.0.0 (build 50000) with online module update checks.
 - Adds online module update metadata for KernelSU/Magisk module managers.
 - Surfaces device authorization and membership transfer states in the app.
 - Hardens device license possession, heartbeat, expiry, and recovery flows.
