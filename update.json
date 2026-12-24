@@ -1,6 +1,6 @@
 {
-  "version": "0.0.0",
-  "versionCode": 0,
-  "zipUrl": "",
+  "version": "5.0.0-8572ed6",
+  "versionCode": 50001,
+  "zipUrl": "https://github.com/pyshivam/geergit-discussion/releases/download/v5.0.0-8572ed6/Geergit-v5.0.0-8572ed6.zip",
   "changelog": "https://raw.githubusercontent.com/pyshivam/geergit-discussion/master/CHANGELOG.md"
 }
