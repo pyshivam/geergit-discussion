@@ -1,5 +1,16 @@
 # Geergit Changelog
 
+## 5.0.0-83454ad — 2026-12-25
+
+- Release build 50002 (`versionCode` 50002, `versionName` `5.0.0-83454ad`).
+- Much faster target app startup and smoother first launch.
+- Instant local saves — profile and device settings save immediately and stay saved after closing Geergit from Recents.
+- Automatic profile settings sync — changes queue offline and sync in the background with automatic retry once back online.
+- Import profile settings from `.json` / `.den` files via **Import .json / .den** on the Profile tab or in Settings, with optional **Activate after import** (settings only, never wipes or restores app data).
+- Persistent top issue banner (**Retry** / **Dismiss**) and live status in Settings → Profiles → Sync profiles replace easy-to-miss pop-up messages.
+- Full randomized defaults on first app enable; Safe Mode toggle removed; cleaner sign-out and re-login.
+- Updating from 50001: profiles pull fresh from the server on first launch; group-enabled apps stay enabled, standalone apps may need to be enabled once again. `/data/.<userId>/` backups are untouched.
+
 ## 5.0.0-8572ed6 — 2026-12-24
 
 - Release build 50001 (`versionCode` 50001, `versionName` `5.0.0-8572ed6`).
