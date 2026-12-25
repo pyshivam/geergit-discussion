@@ -1,5 +1,13 @@
 # Geergit Changelog
 
+## 5.0.1-6a5f90a — 2026-12-26
+
+- Release build 50004 (`versionCode` 50004, `versionName` `5.0.1-6a5f90a`).
+- Fixed target apps crashing or closing on launch on YukiSU with its built-in Zygisk provider; target apps now launch and stay open with spoofing active.
+- Fixed module manager status line showing a false injection cross on YukiZygisk when memory names are hidden from maps; falls back to YukiZygisk's live module status.
+- License-pause protection pauses spoofing without repeatedly stopping target apps (apps run with real device info), with top banner, Paused chip and status notification; clock-skew self-heal; Account version row always shows `Build <versionCode>`.
+- Fully automatic profile sync on launch and foreground resume with silent background retries; removed manual sync rows, sync failure banners and global Settings Profiles card (`Import .json / .den` stays on each app's Profile tab and in Create Profile).
+
 ## 5.0.0-83454ad — 2026-12-25
 
 - Release build 50002 (`versionCode` 50002, `versionName` `5.0.0-83454ad`).
